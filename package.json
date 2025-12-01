@@ -1,0 +1,30 @@
+{
+  "name": "jegyzetmegoszto_rendszer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KabokAkos/Jegyzetmegoszto_rendszer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KabokAkos/Jegyzetmegoszto_rendszer/issues"
+  },
+  "homepage": "https://github.com/KabokAkos/Jegyzetmegoszto_rendszer#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.5.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Notes</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+  <h1>My Notes</h1>
+  <button id="btn-logout">Logout</button>
+  <div id="note-form">
+    <input type="text" id="note-title" placeholder="Title" />
+    <textarea id="note-content" placeholder="Content"></textarea>
+    <label class="checkbox-label">
+      <input type="checkbox" id="note-public"> Public
+    </label>
+    <button id="btn-create">Create</button>
+  </div>
+  <ul id="notes-list"></ul>
+</div>
+<script src="frontend.js"></script>
+</body>
+</html>
